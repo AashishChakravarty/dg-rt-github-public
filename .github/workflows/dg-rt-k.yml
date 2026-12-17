@@ -1,0 +1,9 @@
+name: dg-rt-k
+on: workflow_dispatch
+jobs:
+  k:
+    runs-on: ubuntu-latest
+    environment: dg-rt-k-env
+    timeout-minutes: 2
+    steps:
+      - run: echo dg-rt-k
